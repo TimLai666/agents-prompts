@@ -10,7 +10,7 @@ CHAT-content.md     ← chat 用個人化 prompt，貼進 ChatGPT、Claude 等�
 sync.py             ← 同步工具
 ```
 
-## 安装
+## 安裝
 
 ```bash
 git clone https://github.com/TimLai666/agents-prompts.git
